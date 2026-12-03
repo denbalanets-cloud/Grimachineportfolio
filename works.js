@@ -1,5 +1,29 @@
 window.WORKS = [
   {
+    "id": "1796261366024",
+    "category": "grimachine",
+    "title": "Esoteric Undercurrents",
+    "orient": "h",
+    "desc": "",
+    "tags": [
+      "loop music animation"
+    ],
+    "type": "embed",
+    "src": "https://www.youtube.com/watch?v=ihKP_YJItYU"
+  },
+  {
+    "id": "1796261321600",
+    "category": "grimachine",
+    "title": "Paradox",
+    "orient": "h",
+    "desc": "",
+    "tags": [
+      "loop animation music"
+    ],
+    "type": "embed",
+    "src": "https://www.youtube.com/watch?v=jRh0CaSwIk4"
+  },
+  {
     "id": "1796260867391",
     "category": "grimachine",
     "title": "Don't get me wrong",
