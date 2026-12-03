@@ -17,7 +17,9 @@ header p{color:var(--text-muted);font-size:1.05rem;letter-spacing:1px;padding-bo
 .tab-btn:hover{border-color:var(--accent);color:var(--accent)}
 .tab-btn.active{background:var(--accent);color:var(--bg-color);border-color:var(--accent);font-weight:bold}
 main{max-width:1200px;margin:0 auto;padding:40px 20px;min-height:60vh}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:30px;animation:fadeIn .3s ease-in-out}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:30px;align-items:start;animation:fadeIn .3s ease-in-out}
+.card.v{width:100%;max-width:300px;justify-self:center}
+.media-wrap.v{height:auto;aspect-ratio:9/16}
 @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 .card{background:var(--card-bg);border:1px solid var(--border-color);border-radius:4px;overflow:hidden;transition:transform .3s ease,border-color .3s ease}
 .card:hover{transform:translateY(-4px);border-color:var(--accent-dim)}
@@ -79,8 +81,8 @@ function render(){
   const grid = document.getElementById('grid');
   if (!list.length){ grid.innerHTML = '<p class="empty">В этом разделе пока нет опубликованных работ.</p>'; return; }
   grid.innerHTML = list.map(p => `
-    <div class="card">
-      <div class="media-wrap" data-id="${esc(p.id)}">${media(p)}</div>
+    <div class="card${p.orient==='v'?' v':''}">
+      <div class="media-wrap${p.orient==='v'?' v':''}" data-id="${esc(p.id)}">${media(p)}</div>
       <div class="card-body">
         <div class="card-title">${esc(p.title)}</div>
         <div class="card-desc">${esc(p.desc)}</div>
@@ -101,7 +103,7 @@ grid.addEventListener('click', e => {
   const p = projects.find(x => x.id === w.dataset.id); if (!p || !p.src) return;
   const body = document.getElementById('modalBody');
   if (p.type === 'video') body.innerHTML = `<video src="${esc(p.src)}" controls autoplay loop playsinline></video>`;
-  else if (p.type === 'embed') body.innerHTML = `<div style="width:100%"><iframe src="${esc(embedUrl(p.src))}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe><p style="text-align:center;margin-top:12px;font-family:monospace;font-size:.85rem"><a href="${esc(p.src)}" target="_blank" rel="noopener" style="color:#fff">Открыть на YouTube ↗</a></p></div>`;
+  else if (p.type === 'embed') body.innerHTML = `<div style="${p.orient==='v'?'height:88vh;aspect-ratio:9/16;max-width:100%':'width:100%'}"><iframe style="${p.orient==='v'?'width:100%;height:calc(100% - 34px);aspect-ratio:auto':''}" src="${esc(embedUrl(p.src))}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe><p style="text-align:center;margin-top:12px;font-family:monospace;font-size:.85rem"><a href="${esc(p.src)}" target="_blank" rel="noopener" style="color:#fff">Открыть на YouTube ↗</a></p></div>`;
   else body.innerHTML = `<img src="${esc(p.src)}" alt="">`;
   document.getElementById('modal').classList.add('open');
 });
