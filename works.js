@@ -1,27 +1,23 @@
 window.WORKS = [
   {
-    "id": "1796261366024",
-    "category": "grimachine",
-    "title": "Esoteric Undercurrents",
-    "orient": "h",
-    "desc": "",
-    "tags": [
-      "loop music animation"
-    ],
-    "type": "embed",
-    "src": "https://www.youtube.com/watch?v=ihKP_YJItYU"
-  },
-  {
     "id": "1796261321600",
     "category": "grimachine",
     "title": "Paradox",
     "orient": "h",
     "desc": "",
-    "tags": [
-      "loop animation music"
-    ],
+    "tags": ["loop animation music"],
     "type": "embed",
     "src": "https://www.youtube.com/watch?v=jRh0CaSwIk4"
+  },
+  {
+    "id": "1796261366024",
+    "category": "grimachine",
+    "title": "Esoteric Undercurrents",
+    "orient": "h",
+    "desc": "",
+    "tags": ["loop music animation"],
+    "type": "embed",
+    "src": "https://www.youtube.com/watch?v=ihKP_YJItYU"
   },
   {
     "id": "1796260867391",
@@ -139,10 +135,58 @@ window.WORKS = [
     "title": "intro clock animation",
     "orient": "v",
     "desc": "",
-    "tags": [
-      "frame-by-frame"
-    ],
+    "tags": ["frame-by-frame"],
     "type": "embed",
     "src": "https://www.youtube.com/shorts/I45VCO-ILt0"
+  },
+  {
+    "id": "1797231083989",
+    "category": "completed",
+    "title": "tatoo animation part2",
+    "orient": "h",
+    "desc": "promo tatoo animation",
+    "tags": ["spine"],
+    "type": "embed",
+    "src": "https://vimeo.com/1252620462"
+  },
+  {
+    "id": "1797230966893",
+    "category": "completed",
+    "title": "tatoo animation",
+    "orient": "h",
+    "desc": "promo tatoo animation for target",
+    "tags": ["spine"],
+    "type": "embed",
+    "src": "https://vimeo.com/1252620461"
+  },
+  {
+    "id": "1797230869645",
+    "category": "completed",
+    "title": "Milestone Anniversary Animation",
+    "orient": "h",
+    "desc": "An animated piece commemorating a special milestone, showcasing detailed character design and a warm, celebratory atmosphere",
+    "tags": ["Krita"],
+    "type": "embed",
+    "src": "https://vimeo.com/1252616149"
+  },
+  {
+    "id": "1797230823565",
+    "category": "completed",
+    "title": "Katya Sol Podcast Intro",
+    "orient": "h",
+    "desc": "Podcast intro created for Katya Sol's show. This animation sets the perfect tone for the episodes",
+    "tags": ["moho"],
+    "type": "embed",
+    "src": "https://vimeo.com/1252607408"
+  },
+  {
+    "id": "1797230770950",
+    "category": "completed",
+    "title": "Kripto Animation",
+    "orient": "h",
+    "desc": "Animated intro created for a crypto trading channel",
+    "tags": [],
+    "type": "embed",
+    "src": "https://vimeo.com/1252614277"
   }
 ];
